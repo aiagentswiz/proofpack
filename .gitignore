@@ -1,0 +1,4 @@
+node_modules/
+proofpacks/
+dist/
+.DS_Store

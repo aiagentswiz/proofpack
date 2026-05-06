@@ -1,0 +1,27 @@
+{
+  "schema_version": "0.1",
+  "run_id": "2026-05-06T08-29-43-fix-login-bug-mjs-fix-login-bug",
+  "agent": "node",
+  "prompt": "fix-login-bug.mjs fix login bug",
+  "started_at": "2026-05-06T08:29:43.177Z",
+  "completed_at": "2026-05-06T08:29:43.244Z",
+  "exit_code": 0,
+  "git_before": "e333f0f",
+  "git_after": "e333f0f",
+  "files_changed": [
+    "auth.js"
+  ],
+  "tests_exit_code": 0,
+  "proof_files": [
+    "prompt.txt",
+    "stdout.log",
+    "stderr.log",
+    "git-before.txt",
+    "git-after.txt",
+    "git.diff",
+    "commands.log",
+    "tests.log",
+    "manifest.json",
+    "SHA256SUMS"
+  ]
+}

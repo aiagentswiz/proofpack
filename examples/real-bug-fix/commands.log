@@ -1,0 +1,2 @@
+$ node fix-login-bug.mjs fix login bug
+$ node --check auth.js
